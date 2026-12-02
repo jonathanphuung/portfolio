@@ -1,6 +1,5 @@
-import { TerminalPortfolio } from "@/components/terminal-portfolio";
-import { PROJECTS, SKILLS } from "@/data/portfolio";
+import { redirect } from "next/navigation";
 
 export default function AboutPage() {
-  return <TerminalPortfolio projects={PROJECTS} skills={SKILLS} initialCommand="about" />;
+  redirect("/#experience");
 }
